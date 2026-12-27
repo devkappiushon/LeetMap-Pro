@@ -1,24 +1,24 @@
 {
   "status": "success",
-  "lastSynced": 1798257527497,
-  "lastSyncedISO": "2026-12-26T03:58:47Z",
-  "commitSha": "latest+latest+latest",
+  "lastSynced": 1798342885874,
+  "lastSyncedISO": "2026-12-27T03:41:25Z",
+  "commitSha": "fd80a9a+e095c25+03850eb",
   "sources": [
     {
       "name": "liquidslr/leetcode-company-wise-problems",
-      "commit": "latest",
+      "commit": "fd80a9a2",
       "companies": 470,
       "description": "Primary high-frequency company problem archives"
     },
     {
       "name": "snehasishroy/leetcode-companywise-interview-questions",
-      "commit": "latest",
+      "commit": "e095c259",
       "companies": 659,
       "description": "Multi-window interview questions dataset"
     },
     {
       "name": "samiullah88/leetcode-company-wise-problems",
-      "commit": "latest",
+      "commit": "03850eb5",
       "companies": 470,
       "description": "Curated company problems mirror"
     },
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#3842 Toggle Light Bulbs",
+      "dailyProblem": "#3894 Traffic Signal Color",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3491,
   "sqlProblemsCount": 194,
-  "durationSeconds": 6.35
+  "durationSeconds": 8.05
 }

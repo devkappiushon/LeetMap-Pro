@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1798342885874,
-  "lastSyncedISO": "2026-12-27T03:41:25Z",
+  "lastSynced": 1798430604131,
+  "lastSyncedISO": "2026-12-28T04:03:24Z",
   "commitSha": "fd80a9a+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#3894 Traffic Signal Color",
+      "dailyProblem": "#3964 Minimum Lights to Illuminate a Road",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3491,
   "sqlProblemsCount": 194,
-  "durationSeconds": 8.05
+  "durationSeconds": 6.45
 }

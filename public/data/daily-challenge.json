@@ -1,13 +1,17 @@
 {
-  "date": "2026-12-28",
-  "link": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
-  "id": "3964",
-  "title": "Minimum Lights to Illuminate a Road",
-  "slug": "minimum-lights-to-illuminate-a-road",
-  "difficulty": "MEDIUM",
+  "date": "2026-12-29",
+  "link": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+  "id": "3530",
+  "title": "Maximum Profit from Valid Topological Order in DAG",
+  "slug": "maximum-profit-from-valid-topological-order-in-dag",
+  "difficulty": "HARD",
   "topics": [
     "Array",
-    "Prefix Sum"
+    "Dynamic Programming",
+    "Bit Manipulation",
+    "Graph Theory",
+    "Topological Sort",
+    "Bitmask"
   ],
-  "fetchedAt": 1798430599397
+  "fetchedAt": 1798521957263
 }

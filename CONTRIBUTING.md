@@ -24,10 +24,13 @@ npm run dev    # http://localhost:3000
 Before opening a PR:
 
 ```bash
+npm test
 npm run lint
 npm run validate:data
 npm run build
 ```
+
+Note: `npm test` imports the TypeScript utilities directly via Node's type stripping, so it needs Node.js 22.18+ (or 23.6+), even though the app itself runs on Node 20.9+.
 
 ## Claiming an issue
 

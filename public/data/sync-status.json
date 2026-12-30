@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1798521961329,
-  "lastSyncedISO": "2026-12-29T05:26:01Z",
+  "lastSynced": 1798604544954,
+  "lastSyncedISO": "2026-12-30T04:22:24Z",
   "commitSha": "fd80a9a+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#3530 Maximum Profit from Valid Topological Order in DAG",
+      "dailyProblem": "#2053 Kth Distinct String in an Array",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3491,
   "sqlProblemsCount": 194,
-  "durationSeconds": 7.51
+  "durationSeconds": 6.27
 }

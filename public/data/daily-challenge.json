@@ -1,17 +1,15 @@
 {
-  "date": "2026-12-29",
-  "link": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
-  "id": "3530",
-  "title": "Maximum Profit from Valid Topological Order in DAG",
-  "slug": "maximum-profit-from-valid-topological-order-in-dag",
-  "difficulty": "HARD",
+  "date": "2026-12-30",
+  "link": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+  "id": "2053",
+  "title": "Kth Distinct String in an Array",
+  "slug": "kth-distinct-string-in-an-array",
+  "difficulty": "EASY",
   "topics": [
     "Array",
-    "Dynamic Programming",
-    "Bit Manipulation",
-    "Graph Theory",
-    "Topological Sort",
-    "Bitmask"
+    "Hash Table",
+    "String",
+    "Counting"
   ],
-  "fetchedAt": 1798521957263
+  "fetchedAt": 1798604540674
 }
